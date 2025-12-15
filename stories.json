@@ -1,0 +1,32 @@
+[
+  {
+    "title": "The Little Christmas Star",
+    "text": "Once upon a time, a little star wanted to light up children's hearts...\nAt first it was alone, but soon it found friends.\nEvery night it twinkled brightly in the sky, hoping to make children smile.\nOne Christmas Eve, it shone brighter than ever before, filling the village with joy.\nFrom that night on, it never felt lonely again.",
+    "images": ["images/star1.jpeg", "images/star2.jpeg"],
+    "music": "music/star.mp3"
+  },
+  {
+    "title": "The Little Reindeer",
+    "text": "Rudolph was a little reindeer who feared he wasn't strong enough...\nHe watched the other reindeer fly across the sky and felt sad.\nBut with the help of his friends, he learned to trust himself.\nOne Christmas Eve, he led Santa's sleigh with courage and joy.\nFrom that night, Rudolph was proud and happy.",
+    "images": ["images/deer1.jpeg", "images/deer2.jpeg"],
+    "music": "music/deer.mp3"
+  },
+  {
+    "title": "The Gift of Love",
+    "text": "On Christmas Eve, a poor child made the most beautiful gift...\nHe wrapped it carefully with love and care.\nWhen he gave it to his friend, the smile on their face was priceless.\nEveryone in the village felt the warmth of kindness.\nAnd that Christmas, love shone brighter than any star.",
+    "images": ["images/gift1.jpeg", "images/gift2.jpeg"],
+    "music": "music/gift.mp3"
+  },
+  {
+    "title": "The Snowman Who Came to Life",
+    "text": "One frosty night, a snowman opened his eyes...\nHe looked around the snowy village with wonder.\nChildren laughed and played with him, and he learned to move and dance.\nHe discovered the joy of friendship and giving.\nBy Christmas morning, the whole village celebrated his magical presence.",
+    "images": ["images/snow1.jpeg", "images/snow2.jpeg"],
+    "music": "music/snow.mp3"
+  },
+  {
+    "title": "The Magic of Christmas",
+    "text": "In a small village, people had forgotten the joy of Christmas...\nA little miracle reminded them of love and kindness.\nChildren sang songs and lit candles, spreading happiness.\nFamilies came together and shared gifts with one another.\nThat Christmas, the village rediscovered the true magic of the season.",
+    "images": ["images/magic1.jpeg", "images/magic2.jpeg"],
+    "music": "music/magic.mp3"
+  }
+]
